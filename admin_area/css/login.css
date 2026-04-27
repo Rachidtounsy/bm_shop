@@ -1,0 +1,97 @@
+
+body {
+  background: url("background.JPG") ;
+  background-size: cover;
+  font-family: sans-serif;
+}
+
+
+
+.loginbox {
+  position: relative;
+ 
+  top: 100px;
+    padding: 0;
+  
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+  
+  
+  }
+  .form {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    padding: 80px 40px 40px;
+    background: rgb(141, 101, 26);
+    border-radius: 40px;
+    box-shadow: 15px 15px 30px rgba(0,0,0,0.8);
+    
+  }
+  
+  .form img {
+    position: absolute;
+    top: -50px;
+    left: 40%;
+    width: 100px;
+    background: rgba(255,255,255, 0.8);
+    border-radius: 50%;
+  }
+  .form h1 {
+    background: rgba(255,255,255,1);
+      border-radius: 40px;
+  width: 130px;
+  margin:  0 34%;
+    padding: 3px 4px;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    color: #ff652f;
+  }
+  
+  .submit-btn {
+    color: #fff;
+    display: block;
+    border: none;
+    outline: none;
+    width: 50%;
+    background: #ff652f;
+    font-size: 100%;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 20px;
+    margin: 20px 0 0 20%;
+    border-radius: 8px;
+    cursor: pointer;
+    align-items: center;
+  }
+  .input1{
+    border: none;
+    outline: none;
+    background: #1C1C1C;
+    padding: 10px 20px;
+    border-radius: 15px;
+    margin: 10px 5%;
+    width: 90%;
+    color: #fff;
+   
+  }
+  .input2{
+    margin: 10px  5%;
+    width: 90%;
+    border: none;
+    outline: none;
+    background: #1C1C1C;
+    padding: 10px 20px;
+    border-radius: 15px;
+    
+    color: #fff;
+  }
+  .forgot-pw{
+        margin: -100px 0;
+        color: #fff;
+  }
